@@ -1,0 +1,40 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://yoursite.com/sitemap.xml
+
+# Crawl delay (optional)
+Crawl-delay: 1
+
+# Disallow certain directories (if any)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Allow all search engines to crawl the site
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot  
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+# Allow social media crawlers
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+# Specific instructions for important pages
+# Priority pages for search engines
+Allow: /services/
+Allow: /emirates/
+Allow: /areas/
+Allow: /contact/
+
+# Note: This robots.txt allows all search engine crawlers
+# to access all pages of the UAE car services website
+# to maximize SEO visibility for all 2000+ generated pages

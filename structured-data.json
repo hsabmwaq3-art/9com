@@ -1,0 +1,106 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "خدمات السيارات الإمارات",
+  "alternateName": "UAE Car Services",
+  "description": "أفضل خدمات السيارات في الإمارات العربية المتحدة - ونش، صيانة، إصلاح السيارات في جميع الإمارات",
+  "url": "https://yoursite.com",
+  "telephone": "+971581061588",
+  "image": [
+    "https://yoursite.com/images/car-service-uae.jpg",
+    "https://yoursite.com/images/winch-service-dubai.jpg"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "AE",
+    "addressRegion": "دولة الإمارات العربية المتحدة"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "25.2048",
+    "longitude": "55.2708"
+  },
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "دبي"
+    },
+    {
+      "@type": "AdministrativeArea", 
+      "name": "أبوظبي"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "الشارقة"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "عجمان"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "أم القيوين"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "رأس الخيمة"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "الفجيرة"
+    }
+  ],
+  "serviceType": [
+    "خدمة الونش",
+    "صيانة السيارات",
+    "إصلاح السيارات",
+    "كهرباء السيارات",
+    "تكييف السيارات",
+    "خدمات الإطارات"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "خدمات السيارات",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "خدمة الونش",
+          "description": "خدمة ونش سيارات سريعة وموثوقة على مدار 24 ساعة"
+        }
+      },
+      {
+        "@type": "Offer", 
+        "itemOffered": {
+          "@type": "Service",
+          "name": "صيانة السيارات",
+          "description": "صيانة شاملة للسيارات مع أحدث المعدات والتقنيات"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service", 
+          "name": "إصلاح الأعطال",
+          "description": "إصلاح فوري لجميع أعطال السيارات مع ضمان الجودة"
+        }
+      }
+    ]
+  },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+971581061588",
+      "contactType": "customer service",
+      "availableLanguage": ["ar", "en"]
+    }
+  ],
+  "sameAs": [
+    "https://wa.me/971581061588"
+  ],
+  "priceRange": "$$",
+  "paymentAccepted": ["Cash", "Credit Card"],
+  "currenciesAccepted": "AED"
+}
